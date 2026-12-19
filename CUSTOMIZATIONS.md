@@ -1,14 +1,13 @@
-# Android 1.3 ambient-home variant
+# Android 2.0 ambient-home variant
 
-This branch integrates upstream Free My TV 1.5, tag `v1.5.0`.
+This branch integrates upstream Free My TV 2.0, tag `v2.0.0`.
 It preserves upstream's features and safety checks while adapting the Android home screen.
 This is an independent customization, not an official release. The original license and credits apply.
-LG webOS and Samsung Tizen keep their upstream 1.3 behavior; the custom interface applies to Android.
+LG webOS and Samsung Tizen keep their upstream 2.0 behavior; the custom interface applies to Android.
 
 ## Customizations retained
 
-- Nine app shortcuts visible together. Other TVs can still scroll to additional apps as upstream allows;
-  low-memory TVs keep a nine-app cap. Existing shelf order and editing controls are retained.
+- Six app shortcuts visible together, with horizontal scrolling to the rest. Low-memory TVs keep a nine-app cap. Existing shelf order and editing controls are retained.
 - Recommendations stay visible while the app shelf is focused. Up and Down move focus between
   recommendations and apps without clearing the scene or resetting the selected background palette.
   The app shelf stays close to the recommendation metadata; the drawer and app-sheet transitions remain.
@@ -19,7 +18,7 @@ LG webOS and Samsung Tizen keep their upstream 1.3 behavior; the custom interfac
   or Free My TV. The Preview row previews Free My TV. Selection is preserved by startup verification.
   An explicit TV selection wins; without one, upstream's `screensaver=false` setting is respected.
 
-## Upstream 1.3 retained
+## Upstream functionality retained
 
 Expandable recommendation cards and posters, up to six picks per tab, service filtering, Continue Watching,
 Now Playing, the native personal-photo importer, TMDB key entry, Sleep Timer, manual update checks,
@@ -80,3 +79,7 @@ the original Android 11 TV was also updated to 1.3-custom.2 and passed the same 
 Free My TV was verified as the HOME handler on both devices, with the same nine shortcuts. Both retain their
 original Google screensaver, with a five-minute idle timeout; the Android 14 Google saver was observed starting
 on inactivity. Device addresses and private configuration are not published.
+
+### Android 2.0 custom validation
+
+The 2.0-custom.1 build was installed and visually checked on Philips Android TV 11 and Google TV 14. Six tiles display at once and navigation reaches the ninth shortcut. The selected Google saver remains configured and the weekly update check remains scheduled. Android unit checks passed except the Windows-incompatible settings tool test; the web checks and translation checks passed.
